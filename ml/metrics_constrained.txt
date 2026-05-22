@@ -1,0 +1,46 @@
+Z-Alizadeh Sani - Constrained Logistic Regression
+========================================================
+
+Rows: 303
+Features: 14 (Age, BMI, DM, HTN, Current Smoker, FH, BP, FBS, LDL, HDL, TG, Sex_Male, Obesity_Y, DLP_Y)
+Positive rate: 0.7129
+
+Hold-out metrics
+accuracy:  0.786885
+precision: 0.875000
+recall:    0.813953
+f1:        0.843373
+roc_auc:   0.841085
+
+5-fold CV ROC-AUC: 0.819533 +/- 0.044802
+
+Confusion matrix
+[[13  5]
+ [ 8 35]]
+
+Classification report
+              precision    recall  f1-score   support
+
+           0     0.6190    0.7222    0.6667        18
+           1     0.8750    0.8140    0.8434        43
+
+    accuracy                         0.7869        61
+   macro avg     0.7470    0.7681    0.7550        61
+weighted avg     0.7995    0.7869    0.7912        61
+
+
+Clinical sign constraints
+Age              coef= 0.843764 expected=+1 ok=True
+BMI              coef= 0.030000 expected=+1 ok=True
+DM               coef= 0.374095 expected=+1 ok=True
+HTN              coef= 0.360380 expected=+1 ok=True
+Current Smoker   coef= 0.325292 expected=+1 ok=True
+FH               coef= 0.277143 expected=+1 ok=True
+BP               coef= 0.287837 expected=+1 ok=True
+FBS              coef= 0.322002 expected=+1 ok=True
+LDL              coef= 0.030000 expected=+1 ok=True
+HDL              coef=-0.030000 expected=-1 ok=True
+TG               coef= 0.405089 expected=+1 ok=True
+Sex_Male         coef= 0.212238 expected=+1 ok=True
+Obesity_Y        coef= 0.030000 expected=+1 ok=True
+DLP_Y            coef= 0.030000 expected=+1 ok=True

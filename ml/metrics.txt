@@ -1,0 +1,30 @@
+Z-Alizadeh Sani - Coronary Artery Disease
+================================================
+
+Rows: 303
+Features: 14
+Positive rate: 0.7129
+
+Models
+ model  accuracy  precision   recall       f1  roc_auc
+LogReg  0.803279   0.878049 0.837209 0.857143 0.835917
+    GB  0.721311   0.760000 0.883721 0.817204 0.714470
+   XGB  0.688525   0.750000 0.837209 0.791209 0.714470
+    RF  0.688525   0.772727 0.790698 0.781609 0.708010
+  LGBM  0.655738   0.739130 0.790698 0.764045 0.696382
+
+Best model by ROC-AUC: LogReg
+
+Confusion matrix
+[[13  5]
+ [ 7 36]]
+
+Classification report
+              precision    recall  f1-score   support
+
+           0     0.6500    0.7222    0.6842        18
+           1     0.8780    0.8372    0.8571        43
+
+    accuracy                         0.8033        61
+   macro avg     0.7640    0.7797    0.7707        61
+weighted avg     0.8108    0.8033    0.8061        61
